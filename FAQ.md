@@ -1,37 +1,51 @@
-## try "/hud reload" does not move the y coordinate.
+## Try "/hud reload" does not move the y coordinate.
 
-will also need to reapply the resourcepack.
+You will also need to reapply the resourcepack.
 
-## hud doesn't appear
+---
+## HUD doesn't appear
 
 ![](https://i.imgur.com/5F0IrKW.png)
 
-no resourcepack were applied.
+- No resourcepack were applied. Go and apply it.
 
-resourcepack path for BetterhHud is `BetterhHud/build`
+- The Resourcepack path for BetterhHud is `'BetterhHud/build'` by default.
 
-if using itemsadder, do this
+- If you're using ItemsAdder, go here -> https://github.com/toxicity188/BetterHud/wiki/How-to-install
 
-https://github.com/toxicity188/BetterHud/wiki/How-to-install
+## Don't see any bossbars, don't see any HUD, it's clean.
 
-## don't see any bossbars, don't see any hud, it's clean.
+- If you're using ItemsAdder, will need to set text-effect to false.
 
-if you're using itemsadder, will need to set text-effect to false.
+Link: https://github.com/toxicity188/BetterHud/wiki/Caution
 
-https://github.com/toxicity188/BetterHud/wiki/Caution
+## If the bossbar for Enderdragon or Wither pops up, the HUD is out of alignment.
 
-## if the bossbar for enderdragon or wither pops up, the hud is out of alignment.
+- Set on config.yml `merge-boss-bar: false`
 
-config.yml `merge-boss-bar: false`
-
-this is a specialized bossbar and cannot be resolved.
+- This is a specialized bossbar and cannot be resolved.
 
 ## Optimize resourcepack
 
-1. config.yml(if dont't use shader.yml hotbar.disable: true)
+1. config.yml 
+If you don't use shader.yml set:
+``` yaml
+#shader.yml file
+hotbar:
+	disable: false #true by default
+```
 
-`load-minecraft-default-textures: false`
+and:
+``` yaml
+#config.yml file
+load-minecraft-default-textures: false
+```
 
-2. font.yml (if don't use default font) `scale: 1`
+2. font.yml: 
+   If you don't use default font `scale: 1`
 
-3. minimize font usage types
+1. Minimize font usage types.
+
+# Extra Support?
+Yes we have support, join our Discord: https://discord.gg/5tGVx34sQG
+Remember that BetterHud is a free plugin, and we have no obligation of answer sometimes.
