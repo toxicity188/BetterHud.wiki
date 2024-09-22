@@ -32,7 +32,7 @@ If you don't use shader.yml set:
 ``` yaml
 #shader.yml file
 hotbar:
-  disable: false #true by default
+	disable: false #true by default
 ```
 
 and:
