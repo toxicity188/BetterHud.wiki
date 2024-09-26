@@ -130,3 +130,5 @@ test_gif:
     - test/test_00002.png:2
 ```
 4 ticks, then 1 tick, then 2 ticks, and so on, for a total of 7 ticks.
+
+can use this feature to implement a vanilla minecraft hud. [LINK](https://github.com/toxicity188/BetterHud/wiki/layouts#stack)
