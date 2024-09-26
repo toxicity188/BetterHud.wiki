@@ -3,7 +3,7 @@
   - [layer](https://github.com/toxicity188/BetterHud/wiki/layouts#layer)
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
 - [images layout](https://github.com/toxicity188/BetterHud/wiki/layouts#images-layout)
-  - [stack]
+  - [stack](https://github.com/toxicity188/BetterHud/wiki/layouts#stack)
 - [texts layout](https://github.com/toxicity188/BetterHud/wiki/layouts#texts-layout)
   - [name](https://github.com/toxicity188/BetterHud/wiki/layouts#name)
   - [space](https://github.com/toxicity188/BetterHud/wiki/layouts#space)
