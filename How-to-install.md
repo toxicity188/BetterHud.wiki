@@ -10,6 +10,10 @@ If you have ItemsAdder installed, you can simply merge it by writing this in Ite
 # ItemsAdder config.yml
 merge_other_plugins_resourcepacks_folders:
   - "BetterHud/build"
+
+effects:
+  text-effects:
+    enabled: false
 ```
 
 Else if you have Oraxen installed, you can simply merge it by changing these settings in **BetterHud's** config.
