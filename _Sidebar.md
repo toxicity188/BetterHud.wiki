@@ -5,6 +5,10 @@
 - [Step 4. Caution](https://github.com/toxicity188/BetterHud/wiki/Caution)
 - [FAQ](https://github.com/toxicity188/BetterHud/wiki/FAQ)
 
+# Config
+- [commands]
+- [config]
+
 # Features
 - [images](https://github.com/toxicity188/BetterHud/wiki/images)
 - [fonts](https://github.com/toxicity188/BetterHud/wiki/fonts)
