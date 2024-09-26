@@ -12,11 +12,13 @@ merge_other_plugins_resourcepacks_folders:
   - "BetterHud/build"
 
 effects:
+  hide-scoreboard-numbers: false
+  hide-scoreboard-numbers-old-clients: false
   text-effects:
     enabled: false
 
-hide-scoreboard-numbers: false
-hide-scoreboard-numbers-old-clients: false
+custom-font:
+  enabled: false
 ```
 
 Else if you have Oraxen installed, you can simply merge it by changing these settings in **BetterHud's** config.
