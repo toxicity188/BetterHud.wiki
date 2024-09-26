@@ -3,6 +3,7 @@
   - [layer](https://github.com/toxicity188/BetterHud/wiki/layouts#layer)
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
 - [images layout](https://github.com/toxicity188/BetterHud/wiki/layouts#images-layout)
+  - [stack]
 - [texts layout](https://github.com/toxicity188/BetterHud/wiki/layouts#texts-layout)
   - [name](https://github.com/toxicity188/BetterHud/wiki/layouts#name)
   - [space](https://github.com/toxicity188/BetterHud/wiki/layouts#space)
@@ -88,7 +89,35 @@ image_layout:
 ```
 load the images you set in the [images](https://github.com/toxicity188/BetterHud/wiki/images#type-single) folder.
 
-only common options exist.
+## stack
+```
+images
+armor_stack_image:
+  type: sequence
+  files:
+   - "armor/empty.png"
+   - "armor/half.png"
+   - "armor/full.png"
+
+layouts
+armor_stack_layout:
+  images:
+    1:
+      name: armor_stack_image
+      stack: armor@t / 2
+      max-stack: 10
+      space: 2
+      y: 32
+      x: -40
+```
+
+useful for implementing vanilla minecraft huds
+
+this is the method used for hearts, armor, food, and air
+
+half a space is filled per stack
+
+![](https://proxy.spigotmc.org/aa690a16abd94b88650a92779c1018011d154e8b?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fb94b494a-98cb-4383-a7ac-3da328e8b91d)
 
 # texts layout
 ```
