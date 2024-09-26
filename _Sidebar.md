@@ -6,7 +6,9 @@
 
 # Config
 - [commands]
-- [config]
+- [config.yml]
+- [shader.yml]
+- [etc...]
 
 # Features
 - [images](https://github.com/toxicity188/BetterHud/wiki/images)
