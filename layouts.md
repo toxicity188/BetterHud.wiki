@@ -117,7 +117,7 @@ this is the method used for hearts, armor, food, and air
 
 half a space is filled per stack
 
-![](https://proxy.spigotmc.org/aa690a16abd94b88650a92779c1018011d154e8b?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fb94b494a-98cb-4383-a7ac-3da328e8b91d)
+![a](https://proxy.spigotmc.org/aa690a16abd94b88650a92779c1018011d154e8b?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fb94b494a-98cb-4383-a7ac-3da328e8b91d)
 
 # texts layout
 ```
