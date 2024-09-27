@@ -41,6 +41,8 @@ armor
 air
 exp
 hotbar_slot
+has_permission:name
+potion_effect_duration:name
 
 [MMOCore]
 mmocore_mana
