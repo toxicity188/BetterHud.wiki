@@ -45,14 +45,18 @@ exp
 hotbar_slot
 has_permission:name
 potion_effect_duration:name
+health_percentage
 
 [MMOCore]
 mmocore_mana
 mmocore_max_mana
+mmocore_mana_percentage
 mmocore_stamina
 mmocore_max_stamina
+mmocore_stamina_percentage
 mmocore_stellium
 mmocore_max_stellium
+mmocore_stellium_percentage
 mmocore_party_member_count
 mmocore_guild_member_count
 mmocore_experience
