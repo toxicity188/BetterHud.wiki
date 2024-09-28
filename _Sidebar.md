@@ -3,12 +3,7 @@
 - [Step 2. vs HappyHUD](https://github.com/toxicity188/BetterHud/wiki/vs-HappyHUD)
 - [Step 3. How to install](https://github.com/toxicity188/BetterHud/wiki/How-to-install)
 - [FAQ](https://github.com/toxicity188/BetterHud/wiki/FAQ)
-
-# Config
 - [commands]
-- [config.yml]
-- [shader.yml]
-- [etc...]
 
 # Features
 - [images](https://github.com/toxicity188/BetterHud/wiki/images)
