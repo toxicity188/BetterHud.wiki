@@ -115,7 +115,7 @@ useful for implementing vanilla minecraft huds
 
 this is the method used for hearts, armor, food, and air
 
-half a space is filled per stack
+one space per stack is filled.
 
 ![](https://i.imgur.com/oRAQRe1.gif)
 
