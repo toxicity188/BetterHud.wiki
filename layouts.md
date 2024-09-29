@@ -203,7 +203,7 @@ The player uses the syntax 'hud player'.
 ex. `[skript_variable:%{test::%uuid of hud player%}%]`
 
 ***
-can use <space:n> to fine-tune the spacing between characters.
+can use `<space:n>` to fine-tune the spacing between characters.
 
 ex. `"test<space:100>layout"`
 
