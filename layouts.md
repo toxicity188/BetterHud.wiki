@@ -136,7 +136,7 @@ text_layout:
       y: -10
       scale: 0.5
       outline: true
-      deserialize-text: true
+      #deserialize-text: true
       background: test
       background-scale: 0.6
 ```
