@@ -17,7 +17,7 @@ You will also need to reapply the resourcepack.
 
 - If you're using ItemsAdder, will need to set text-effect to false.
 
-Link: https://github.com/toxicity188/BetterHud/wiki/Caution
+Link: https://github.com/toxicity188/BetterHud/wiki/How-to-install
 
 ## If the bossbar for Enderdragon or Wither pops up, the HUD is out of alignment.
 
