@@ -23,6 +23,7 @@ comparison works like this `first >= second`
 
 # gate
 types: and , or
+
 `default: and`
 
 sets the method of the condition.
