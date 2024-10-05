@@ -46,6 +46,11 @@ load-minecraft-default-textures: false
 
 1. Minimize font usage types.
 
+## Text is displaying strangely
+![](https://i.imgur.com/uA5MPif.png)
+
+It's a problem with that font. need to replace it with a different font
+
 # Extra Support?
 Yes we have support, join our Discord: https://discord.gg/5tGVx34sQG
 Remember that BetterHud is a free plugin, and we have no obligation of answer sometimes.
