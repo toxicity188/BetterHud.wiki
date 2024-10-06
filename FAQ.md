@@ -56,6 +56,9 @@ It's a problem with that font. need to replace it with a different font
 
 **have used itemsadder as an example, but the general cause and solution is the same.**
 
+the shader core files that betterhud is using.
+`rendertype_entity_cutout.vsh`, `rendertype_entity_translucent_cull.vsh`, `rendertype_text.vsh`
+
 the resourcepack for betterhud was not merged properly, resulting in only some shader cores being applied.
 
 this happens when you make a mistake in the itemsadder, or when the itemsadder has a different shader core inside and ignores the betterhud's shader core.
