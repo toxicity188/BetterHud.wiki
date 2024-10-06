@@ -51,7 +51,7 @@ load-minecraft-default-textures: false
 
 It's a problem with that font. need to replace it with a different font
 
-## Item turned black
+## Items turned black
 ![](https://i.imgur.com/YiRrrlE.png)
 
 **have used itemsadder as an example, but the general cause and solution is the same.**
