@@ -51,6 +51,17 @@ load-minecraft-default-textures: false
 
 It's a problem with that font. need to replace it with a different font
 
+## Item turned black
+![](https://i.imgur.com/YiRrrlE.png)
+
+**have used itemsadder as an example, but the general cause and solution is the same.**
+
+the resourcepack for betterhud was not merged properly, resulting in only some shader cores being applied.
+
+this happens when you make a mistake in the itemsadder, or when the itemsadder has a different shader core inside and ignores the betterhud's shader core.
+
+check and resolve the console error caused by a configuration error in itemsadder, or delete all shader core files that are duplicated with betterhud in the folders included in “merge_other_plugins_resourcepacks_folders” or in "itemsadder/contents"
+
 # Extra Support?
 Yes we have support, join our Discord: https://discord.gg/5tGVx34sQG
 Remember that BetterHud is a free plugin, and we have no obligation of answer sometimes.
