@@ -11,7 +11,7 @@ need to define a placeholder.
 
 create a yml file in the placeholder folder and enter it as shown in the picture.
 
-works async when 'async: true'
+works async when `async: true`
 
 ```
 test:
