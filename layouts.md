@@ -64,7 +64,10 @@ ex. `layer: 1`
 
 ## x,y coordinates
 coordinates of the layout can be moved in pixels.
+
 you can move the entire layout or customize it individually.
+
+**Decimal numbers are not possible**.
 
 default : 0
 
