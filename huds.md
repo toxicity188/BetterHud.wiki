@@ -1,5 +1,7 @@
 hud can be thought of as a way to bundle and manage layouts.
 
+**GUI coordinates can be adjusted in decimal increments.**
+
 ```
 example_hud:
   layouts:
@@ -13,8 +15,8 @@ example_hud:
       y: 90
     3:
       name: layout_name_3
-      x: 40
-      y: 90
+      x: 40.8
+      y: 90.4
     ...
 ```
 slight difference from the layout is that the coordinates in the hud are given as a percentage of the player's screen.
