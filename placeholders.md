@@ -6,17 +6,19 @@ this method can cause memory leaks depending on how the plugin providing the PAP
 typical example is javascript
 
 ## sync PAPI
-**It was originally sync, but now works async.**
 
 need to define a placeholder.
 
 create a yml file in the placeholder folder and enter it as shown in the picture.
+
+works async when 'async: true'
 
 ```
 test:
   variable: online
   placeholder: "%server_online%"
   update: 20
+  #async: true
 ```
 
 ![](https://i.imgur.com/e6cF0P0.png)
