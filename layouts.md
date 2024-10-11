@@ -289,9 +289,7 @@ the head becomes three-dimensional
 
 ![](https://i.imgur.com/KeNX99w.png)
 
-default: `false`
-
-ex. `fancy: true`
+ex. `type: fancy`
 
 # animations
 animations can basically be organized by math formulas and use the exp4j library.
