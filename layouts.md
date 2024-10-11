@@ -2,6 +2,7 @@
   - [scale](https://github.com/toxicity188/BetterHud/wiki/layouts#scale)
   - [layer](https://github.com/toxicity188/BetterHud/wiki/layouts#layer)
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
+  - [align](https://github.com/toxicity188/BetterHud/wiki/layouts#align)
 - [images layout](https://github.com/toxicity188/BetterHud/wiki/layouts#images-layout)
   - [stack](https://github.com/toxicity188/BetterHud/wiki/layouts#stack)
 - [texts layout](https://github.com/toxicity188/BetterHud/wiki/layouts#texts-layout)
@@ -12,7 +13,6 @@
   - [use-legacy-format](https://github.com/toxicity188/BetterHud/wiki/layouts#use-legacy-format)
   - [pattern](https://github.com/toxicity188/BetterHud/wiki/layouts#pattern)
   - [follow](https://github.com/toxicity188/BetterHud/wiki/layouts#follow)
-  - [align](https://github.com/toxicity188/BetterHud/wiki/layouts#align)
   - [outline](https://github.com/toxicity188/BetterHud/wiki/layouts#outline)
   - [deserialize-text](https://github.com/toxicity188/BetterHud/wiki/layouts#deserialize-text)
   - [background](https://github.com/toxicity188/BetterHud/wiki/layouts#background)
@@ -78,6 +78,16 @@ ex.
 `x: 10`
 
 `y: -10`
+
+## align
+this refers to how the text should be aligned.
+
+types: left, center, right
+
+ex. `align: center`
+
+![](https://i.imgur.com/SJZ1sBv.png)
+
 
 # images layout
 
@@ -227,15 +237,6 @@ format type : `bold <b>, obfuscated <obf>`
 If the player's name is returned as a PAPI, get the entered player's information for all PAPIs (pattern, conditions, etc.) used in that layout.
 
 ex. `follow: parties_member_exclude_mine:1`
-
-## align
-this refers to how the text should be aligned.
-
-types: left, center, right
-
-ex. `align: center`
-
-![](https://i.imgur.com/SJZ1sBv.png)
 
 ## outline
 whether or not to put a drop shadow on the text.
