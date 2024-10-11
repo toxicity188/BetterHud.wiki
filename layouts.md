@@ -19,6 +19,7 @@
   - [background-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#background-scale)
 - [heads layout](https://github.com/toxicity188/BetterHud/wiki/layouts#heads-layout)
   - [follow](https://github.com/toxicity188/BetterHud/wiki/layouts#follow-1)
+  - [fancy](https://github.com/toxicity188/BetterHud/wiki/layouts#fancy)
 - [animations](https://github.com/toxicity188/BetterHud/wiki/layouts#animations)
   - [type](https://github.com/toxicity188/BetterHud/wiki/layouts#type)
 layout is a grouping of text and images.
@@ -289,6 +290,7 @@ the head becomes three-dimensional
 ![](https://i.imgur.com/KeNX99w.png)
 
 default: `false`
+
 ex. `fancy: true`
 
 # animations
