@@ -66,6 +66,26 @@ this happens when you make a mistake in the itemsadder, or when the itemsadder h
 
 check and resolve the console error caused by a configuration error in itemsadder, or delete all shader core files that are duplicated with betterhud in the folders included in “merge_other_plugins_resourcepacks_folders” or in "itemsadder/contents"
 
+# When put PlaceholderAPI in pattern, the layout disappeared.
+
+Be aware of legacy format in PlaceholderAPI.
+
+Some placeholder returns a text with legacy format. it can occurs error with BetterHud.
+
+for example, a color code. e.g.`&aText`
+
+Even if it is plainly printed in white, it may be color-coded like "&fText", "§fText". 
+
+This issue can be caused by the following
+
+1. text layout has use-legacy-format set to false (default: true)
+2. legacy-serializer in config.yml contains legacy characters of a different type than the one set.
+
+It is usually caused by issue 2. If you get the error, try applying a different type and restarting the server.
+
+types of legacy-serializer: `ampersand`(&), `section`(§)
+
+
 # Extra Support?
 Yes we have support, join our Discord: https://discord.gg/5tGVx34sQG
 Remember that BetterHud is a free plugin, and we have no obligation of answer sometimes.
