@@ -283,6 +283,14 @@ If a player's name is returned to the PAPI, display that player's head.
 
 ex. `follow: parties_member_exclude_mine:1`
 
+## fancy
+the head becomes three-dimensional
+
+![](https://i.imgur.com/KeNX99w.png)
+
+default: `false`
+ex. `fancy: true`
+
 # animations
 animations can basically be organized by math formulas and use the exp4j library.
 
