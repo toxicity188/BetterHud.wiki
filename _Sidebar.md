@@ -5,8 +5,6 @@
 - [FAQ](https://github.com/toxicity188/BetterHud/wiki/FAQ)
 - [commands](https://github.com/toxicity188/BetterHud/wiki/commands)
 
-# Tutorial
-- []
 # Features
 - [images](https://github.com/toxicity188/BetterHud/wiki/images)
 - [fonts](https://github.com/toxicity188/BetterHud/wiki/fonts)
