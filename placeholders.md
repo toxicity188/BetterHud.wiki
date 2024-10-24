@@ -35,7 +35,7 @@ ex.`papi:cmi_user_name`
 # built-in PAPI
 if you can, this is the most recommended method.
 
-## bukkit
+## Bukkit
 
 ### Default Listeners
 ```
@@ -52,7 +52,7 @@ absorption
 name
 gamemode
 ```
-### default Placeholders (return Number)
+### Default (return Number)
 ```
 hotbar_slot
 health
