@@ -139,6 +139,11 @@ mmocore_bounded_skill:arg
 mmocore_bounded_slot:arg
 ```
 
+## MMOItems (return String)
+```
+mmoitems_mainhand_skill:arg
+```
+
 ### MythicMobs (return String)
 ```
 mythicmobs_caster_variable:arg
@@ -158,3 +163,29 @@ mythicmobs_aura_duration:arg
 ```
 mythicmobs_has_aura:arg
 ```
+
+### WorldGuard (return Boolean)
+```
+worldguard_in_region:name
+```
+
+### Vault (return Number)
+```
+vault_money
+```
+
+### Skript (return String)
+```
+skript_variable:variable (ex. skript_variable:%{test::%uuid of hud player%}%)
+```
+
+### Parties (return String)
+```
+parties_member:number
+parties_member_exclude_mine:number
+```
+
+## Fabric
+comming soon
+## Velocity
+comming soon
