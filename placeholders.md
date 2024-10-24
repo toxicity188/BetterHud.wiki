@@ -186,7 +186,6 @@ parties_member_exclude_mine:number
 ```
 
 ## Fabric
-comming soon
 ### Default Listeners
 ```
 health
