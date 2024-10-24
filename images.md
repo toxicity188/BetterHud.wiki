@@ -55,23 +55,10 @@ they decrease in the direction shown in the photo below.
 ## class (default)
 built-in listeners
 ```
-health
-food
-armor
-air
-exp
-absorption
 placeholder (details below)
 ```
+etc [Link](https://github.com/toxicity188/BetterHud/wiki/placeholders#built-in-papi)
 
-## class (compatible)
-compatible plugins listeners
-```
-mmocore_mana
-mmocore_stamina
-mmocore_stellium
-mmocore_experience
-```
 
 
 ## placeholder listener
