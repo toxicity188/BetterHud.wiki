@@ -52,13 +52,12 @@ they decrease in the direction shown in the photo below.
 ![](https://i.imgur.com/Q8xFIFP.png)
 
 
-## class (default)
+## class
 built-in listeners
 ```
 placeholder (details below)
 ```
 etc: [[Link]](https://github.com/toxicity188/BetterHud/wiki/placeholders#built-in-papi)
-
 
 
 ## placeholder listener
