@@ -22,3 +22,5 @@
 - [built-in placeholders](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90bukkit)
 ### Fabric
 - [built-in placeholders](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90fabric)
+### Velocity
+- [built-in placeholders](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90velocity)
