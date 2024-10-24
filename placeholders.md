@@ -35,65 +35,8 @@ ex.`papi:cmi_user_name`
 ## built-in PAPI
 if you can, this is the most recommended method.
 
-ex. [health] [mmocore-exp] ...
-
-```
-[default]
-health
-food
-armor
-air
-exp
-hotbar_slot
-has_permission:name
-potion_effect_duration:name
-health_percentage
-
-[MMOCore]
-mmocore_mana
-mmocore_max_mana
-mmocore_mana_percentage
-mmocore_stamina
-mmocore_max_stamina
-mmocore_stamina_percentage
-mmocore_stellium
-mmocore_max_stellium
-mmocore_stellium_percentage
-mmocore_party_member_count
-mmocore_guild_member_count
-mmocore_experience
-mmocore_level
-mmocore_stat:name
-mmocore_claims
-mmocore_current_cooldown_slot:number
-mmocore_current_cooldown_skill:name
-mmocore_skill_bound_index:name
-mmocore_skill_level:name
-mmocore_class
-mmocore_guild_id
-mmocore_guild_name
-mmocore_skill_name:name
-mmocore_is_casting_mode
-mmocore_bounded_skill:name
-mmocore_bounded_slot:number
-mmocore_required_mana_skill:name
-mmocore_required_stamina_skill:name
-mmocore_casting_slot:name
-
-[skript]
-[skript_variable:%{test::%uuid of hud player%}%]
-
-[mythicmobs]
-mythicmobs_aura_stack:name
-mythicmobs_has_aura:name
-
-[vault]
-vault_money
-
-[worldguard]
-worldguard_in_region:name
-
-[parties]
-parties_member_exclude_mine:number
+- [Bukkit](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90bukkit)
+- [Fabric](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90fabric)
+- [Velocity](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90velocity)
 
 ```
