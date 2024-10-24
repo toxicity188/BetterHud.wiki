@@ -16,3 +16,6 @@
 - [layouts](https://github.com/toxicity188/BetterHud/wiki/layouts)
 - [huds](https://github.com/toxicity188/BetterHud/wiki/huds)
 - [popups](https://github.com/toxicity188/BetterHud/wiki/popups)
+
+# Bukkit
+- [built-in placeholders](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90bukkit)
