@@ -37,7 +37,7 @@ if you can, this is the most recommended method.
 
 ## bukkit
 
-### default Listeners
+### Default Listeners
 ```
 health
 vehicle_health
@@ -47,7 +47,7 @@ air
 exp
 absorption
 ```
-### Placeholders (return String)
+### Default (return String)
 ```
 name
 gamemode
@@ -79,7 +79,7 @@ vehicle_health_percentage
 vehicle_air
 vehicle_max_air
 ```
-### default Placeholders (return Boolean)
+### Default (return Boolean)
 ```
 dead
 frozen
