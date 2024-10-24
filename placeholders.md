@@ -187,5 +187,60 @@ parties_member_exclude_mine:number
 
 ## Fabric
 comming soon
+### Default Listeners
+```
+health
+vehicle_health
+food
+armor
+air
+exp
+absorption
+```
+
+### Default (return String)
+```
+name
+gamemode
+```
+
+### Default (return Number)
+```
+hotbar_slot
+
+health
+food
+armor
+max_health
+absorption
+max_health_with_absorption
+health_percentage
+level
+air
+max_air
+
+potion_effect_duration:arg
+
+vehicle_health
+vehicle_max_health
+vehicle_max_health_with_absorption
+vehicle_health_percentage
+
+vehicle_air
+vehicle_max_air
+```
+
+### Default (return Boolean)
+```
+dead
+frozen
+has_permission:arg
+```
+
+### [placeholder-api (return String)](https://modrinth.com/mod/placeholder-api)
+```
+placeholder_api_parse:arg
+```
+
 ## Velocity
 comming soon
