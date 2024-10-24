@@ -84,4 +84,77 @@ vehicle_max_air
 dead
 frozen
 has_permission:name (ex. has_permission:hud.hud)
+
+### MMOCore Listeners
+```
+mana
+stamina
+stellium
+experience
+cooldown_slot
+cooldown_skill
+```
+### MMOCore (return String)
+```
+mmocore_class
+mmocore_guild_id
+mmocore_guild_name
+mmocore_skill_name:arg
+mmocore_party_member:number
+mmocore_party_member_exclude_mine:number
+```
+
+### MMOCore (return Number)
+```
+mmocore_mana
+mmocore_max_mana
+mmocore_mana_percentage
+mmocore_stamina
+mmocore_max_stamina
+mmocore_stamina_percentage
+mmocore_stellium
+mmocore_max_stellium
+mmocore_stellium_percentage
+mmocore_party_member_count
+mmocore_guild_member_count
+mmocore_exp
+mmocore_max_exp
+mmocore_level
+mmocore_stat:arg
+mmocore_temp_stat:arg
+mmocore_claims:arg
+mmocore_current_cooldown_slot:arg
+mmocore_current_cooldown_skill:arg
+mmocore_required_mana_skill:arg
+mmocore_required_stamina_skill:arg
+mmocore_skill_bound_index:arg
+mmocore_skill_level:arg
+mmocore_casting_slot:arg
+```
+
+### MMOCore (return Boolean)
+```
+mmocore_is_casting_mode
+mmocore_bounded_skill:arg
+mmocore_bounded_slot:arg
+```
+
+### MythicMobs (return String)
+```
+mythicmobs_caster_variable:arg
+mythicmobs_target_variable:arg
+mythicmobs_world_variable:arg
+```
+
+### MythicMobs (return Number)
+```
+mythicmobs_current_cooldown:arg
+mythicmobs_aura_stack:arg
+mythicmobs_aura_max_duration:arg
+mythicmobs_aura_duration:arg
+```
+
+### MythicMobs (return Boolean)
+```
+mythicmobs_has_aura:arg
 ```
