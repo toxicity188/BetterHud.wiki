@@ -139,7 +139,7 @@ mmocore_bounded_skill:arg
 mmocore_bounded_slot:arg
 ```
 
-## MMOItems (return String)
+### MMOItems (return String)
 ```
 mmoitems_mainhand_skill:arg
 ```
