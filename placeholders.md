@@ -5,7 +5,7 @@ this method can cause memory leaks depending on how the plugin providing the PAP
 
 typical example is javascript
 
-## sync PAPI
+# sync PAPI
 
 need to define a placeholder.
 
@@ -27,16 +27,61 @@ test:
 
 can then use it in the following format: "[string:online]"
 
-## async PAPI
+# async PAPI
 don't need to configure anything, just use "[papi:name]".
 
 ex.`papi:cmi_user_name`
 
-## built-in PAPI
+# built-in PAPI
 if you can, this is the most recommended method.
 
-- [Bukkit](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90bukkit)
-- [Fabric](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90fabric)
-- [Velocity](https://github.com/toxicity188/BetterHud/wiki/placeholders%E2%80%90velocity)
+## default
 
+### Listeners
+```
+health
+vehicle_health
+food
+armor
+air
+exp
+absorption
+```
+### Placeholders (return String)
+```
+name
+gamemode
+```
+### Placeholders (return Number)
+```
+hotbar_slot
+health
+food
+armor
+air
+max_air
+max_health
+absorption
+max_health_with_absorption
+health_percentage
+level
+
+potion_effect_duration:name (ex. potion_effect_duration:blindness)
+
+empty_space
+total_amount:item_type (ex. total_amount:stone)
+storage:item_type (ex. storage:stone)
+
+vehicle_health
+vehicle_max_health
+vehicle_max_health_with_absorption
+vehicle_health_percentage
+vehicle_air
+vehicle_max_air
+```
+### Placeholders (return Boolean)
+```
+dead
+frozen
+has_permission:name (ex. has_permission:hud.hud)
 ```
