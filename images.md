@@ -57,7 +57,7 @@ built-in listeners
 ```
 placeholder (details below)
 ```
-etc [Link](https://github.com/toxicity188/BetterHud/wiki/placeholders#built-in-papi)
+etc: [[Link]](https://github.com/toxicity188/BetterHud/wiki/placeholders#built-in-papi)
 
 
 
