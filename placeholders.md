@@ -243,4 +243,11 @@ placeholder_api_parse:arg
 ```
 
 ## Velocity
-comming soon
+### Default (return String)
+```
+name
+```
+### Default (return Number)
+```
+ping
+```
