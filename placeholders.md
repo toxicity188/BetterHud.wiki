@@ -35,7 +35,7 @@ ex.`papi:cmi_user_name`
 # built-in PAPI
 if you can, this is the most recommended method.
 
-## default
+## bukkit
 
 ### Listeners
 ```
