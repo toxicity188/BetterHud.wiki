@@ -84,7 +84,7 @@ vehicle_max_air
 dead
 frozen
 has_permission:name (ex. has_permission:hud.hud)
-
+```
 ### MMOCore Listeners
 ```
 mana
