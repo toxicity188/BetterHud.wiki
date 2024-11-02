@@ -112,6 +112,8 @@ Let's start with an image that exists in the hud by default.
 
 Just like did with the font, layout, and hud, we need to give the image an ID.
 
+have omitted the image, but you can put it in your assets folder.
+
 1. Create a yml file in the images folder and fill it with the following
 ```
 example_image:
@@ -139,3 +141,5 @@ Can just do “/hud reload” for the x-coordinate, but will need to reapply the
 3. Reapply the resourcepack after “/hud reload”
 
 ![](https://i.imgur.com/upwCcEy.png)
+
+## 4. Putting head on the screen
