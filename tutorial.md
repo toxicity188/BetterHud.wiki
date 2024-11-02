@@ -105,4 +105,4 @@ pattern: "[vault_money@t + 50]$"
 ```
 ![](https://i.imgur.com/oklfLid.png)
 
-won't use it to display money, but will find plenty of uses for it.
+won't use it to display money, but will find plenty of uses for it. [[wiki]](https://github.com/toxicity188/BetterHud/wiki/operations)
