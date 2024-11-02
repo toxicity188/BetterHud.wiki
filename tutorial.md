@@ -10,7 +10,18 @@ and will use economy plugin with vault as an example, so install it if you can.
 
 If you applied the resourcepack successfully, you should see something like this.
 
-Here will be applying images, layouts, heads, and some features.
+Will be applying images, layouts, heads, and some features to it.
 
 ## 1. Applying fonts
-First of all, will get a TTF font and apply it.
+First of all, will get a TTF font and apply it. 
+
+1. put files with extensions like ttf and otf in the fonts folder.
+
+![](https://i.imgur.com/C2NbdUf.png)
+
+2. create a yml file in the texts folder
+(You can name all the files you create however you want.)
+
+![](https://i.imgur.com/r9TLnQR.png)
+
+For more information, see the following link [Link](https://github.com/toxicity188/BetterHud/wiki/fonts)
