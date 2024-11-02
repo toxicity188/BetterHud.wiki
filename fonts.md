@@ -79,3 +79,7 @@ Latin alphabet always be included, and there are other language like this:
 - hindi
 - arab
 - hebrew
+
+
+## bitmap font
+[](https://i.imgur.com/HoZEyYd.png)
