@@ -4,7 +4,7 @@
 - [unique](https://github.com/toxicity188/BetterHud/wiki/popups#unique)
 - [queue](https://github.com/toxicity188/BetterHud/wiki/popups#queue)
   - [always-check-condition](https://github.com/toxicity188/BetterHud/wiki/popups#always-check-condition)
-- [push]
+- [push](https://github.com/toxicity188/BetterHud/wiki/popups#push)
 - [sort](https://github.com/toxicity188/BetterHud/wiki/popups#sort)
 - [duration](https://github.com/toxicity188/BetterHud/wiki/popups#duration)
 - [key-mapping](https://github.com/toxicity188/BetterHud/wiki/popups#key-mapping)
