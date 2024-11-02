@@ -106,3 +106,36 @@ pattern: "[vault_money@t + 50]$"
 ![](https://i.imgur.com/oklfLid.png)
 
 won't use it to display money, but will find plenty of uses for it. [[wiki]](https://github.com/toxicity188/BetterHud/wiki/operations)
+
+## 3. Putting image on the screen
+Let's start with an image that exists in the hud by default.
+
+Just like did with the font, layout, and hud, we need to give the image an ID.
+
+1. Create a yml file in the images folder and fill it with the following
+```
+example_image:
+  type: single
+  file: air_bar.png
+```
+
+2. Back in the layout, enter the following
+```
+example_layout:
+  texts:
+    1:
+      name: example_font
+      pattern: "[vault_money@t + 50]$"
+      x: 0
+      y: 0
+  images:
+    1:
+      name: example_image
+      x: 0
+      y: -10
+```
+Can just do “/hud reload” for the x-coordinate, but will need to reapply the resourcepack for the y-coordinate.
+
+3. Reapply the resourcepack after “/hud reload”
+
+![](https://i.imgur.com/upwCcEy.png)
