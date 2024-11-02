@@ -4,6 +4,7 @@
 - [unique](https://github.com/toxicity188/BetterHud/wiki/popups#unique)
 - [queue](https://github.com/toxicity188/BetterHud/wiki/popups#queue)
   - [always-check-condition](https://github.com/toxicity188/BetterHud/wiki/popups#always-check-condition)
+- [push]
 - [sort](https://github.com/toxicity188/BetterHud/wiki/popups#sort)
 - [duration](https://github.com/toxicity188/BetterHud/wiki/popups#duration)
 - [key-mapping](https://github.com/toxicity188/BetterHud/wiki/popups#key-mapping)
@@ -26,6 +27,7 @@ monster_health:
   group: mob_group
   unique: true # default: false
   queue: true # default: false
+  #push: true
   always-check-condition: false # default: true
   sort: first # types: last/first , default: last
   duration: 60 #tick
@@ -124,6 +126,12 @@ default: `true`
 `always-check-condition: false`, waiting popups will not decrease in duration.
 
 ![](https://i.imgur.com/0wdOKLs.png)
+
+# push
+
+When popup requests reach a maximum, push the oldest popup immediately
+
+default: `false`
 
 # sort
 
