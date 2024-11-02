@@ -82,4 +82,4 @@ Latin alphabet always be included, and there are other language like this:
 
 
 ## bitmap font
-[d](https://i.imgur.com/HoZEyYd.png)
+![](https://i.imgur.com/HoZEyYd.png)
