@@ -24,7 +24,7 @@ First of all, will get a TTF font and apply it.
 
 ![](https://i.imgur.com/r9TLnQR.png)
 
-3. In “texts/example.yml”, enter the following
+3. in “texts/example.yml”, enter the following
 ```
 example_font:
   file: example.ttf
@@ -32,3 +32,51 @@ example_font:
 ```
 
 For more information, see the following [Link](https://github.com/toxicity188/BetterHud/wiki/fonts)
+
+## 2. Putting text on the screen
+1. create yml file in the layouts folder.
+
+2. enter the following
+
+```
+example_layout:
+  texts:
+    1:
+      name: example_font
+      pattern: "text"
+      x: 0
+      y: 0
+```
+When set font above, we set the font ID to 'example_font'
+
+name is the font to use and the pattern is the content to put in it.
+
+Similarly, the layout has an ID of 'example_layout'
+
+cannot be viewed directly on the screen, so need to set up a hud or popup to output it.
+
+3. Create yml file in the huds folder and enter the following
+```
+example_hud:
+  layouts:
+    1:
+      name: example_layout
+      x: 50
+      y: 50
+```
+In the hud file, name refers to the layout ID to be output.
+
+The coordinates simply mean that it is centered, for more information, read the feature wiki.
+
+4. Add a line to config.yml and do “/hud reload”
+```
+default-hud:
+- test_hud
+- example_hud
+```
+This is the hud that will be displayed by default.
+
+5. Then reapply the resource pack. If you are using itemsadder, enter “/iazip”
+
+6. It looks great! To learn more about text layout, check out the [wiki](https://github.com/toxicity188/BetterHud/wiki/layouts#texts-layout)
+![](https://i.imgur.com/Lfvv9eu.png)
