@@ -33,7 +33,7 @@ example_font:
 
 For more information, see the following [Link](https://github.com/toxicity188/BetterHud/wiki/fonts)
 
-## 2. Putting text on the screen
+## 2-1. Putting text on the screen
 1. create yml file in the layouts folder.
 
 2. enter the following
@@ -80,3 +80,18 @@ This is the hud that will be displayed by default.
 
 6. It looks great! To learn more about text layout, check out the [wiki](https://github.com/toxicity188/BetterHud/wiki/layouts#texts-layout)
 ![](https://i.imgur.com/Lfvv9eu.png)
+
+## 2-2. To output the PlaceholderAPI
+1. Return to the layout again and modify the pattern content.
+vault_money
+```
+pattern: "[vault_money]"
+```
+This is a PAPI built into BetterHud and can be found at the following [link](https://github.com/toxicity188/BetterHud/wiki/placeholders) for more information
+
+![](https://i.imgur.com/rujndFc.png)
+
+2. Good, patterns can mix papi and plain text. Set it up like this
+```
+pattern: "[vault_money]$"
+```
