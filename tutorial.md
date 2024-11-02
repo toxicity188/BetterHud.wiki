@@ -95,3 +95,14 @@ This is a PAPI built into BetterHud and can be found at the following [link](htt
 ```
 pattern: "[vault_money]$"
 ```
+
+If you do “/hud reload”, it will look like this.
+![](https://i.imgur.com/ytPwe2P.png)
+
+3. Let's use the operations feature.
+```
+pattern: "[vault_money@t + 50]$"
+```
+![](https://i.imgur.com/oklfLid.png)
+
+won't use it to display money, but will find plenty of uses for it.
