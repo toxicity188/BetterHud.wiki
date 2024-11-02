@@ -178,3 +178,76 @@ example_head:
 
 3. Reapply the resourcepack after “/hud reload”
 ![](https://i.imgur.com/LChdp7m.png)
+
+## 5. Fixed positioning regardless of GUI proportions
+![](https://i.imgur.com/03R9w5B.png)
+
+If the coordinates in the hud have numbers other than 0, 50, or 100, the ratio is skewed.
+
+For more information on why, see the following [wiki](https://github.com/toxicity188/BetterHud/wiki/huds#position-of-the-hud-changes-with-gui-scale)
+
+will see why later, but for now, let's anchor the head to the top left.
+
+1. Detach the head's layout and adjust its y-coordinate to 0.
+```
+example_layout:
+  texts:
+    1:
+      name: example_font
+      pattern: "[vault_money@t + 50]$"
+      x: 0
+      y: 0
+  images:
+    1:
+      name: example_image
+      x: 0
+      y: -10
+      
+head_layout:
+  heads:
+    0:
+      name: example_head
+      x: 0
+      y: 0
+```
+
+2. Navigate to your HUD file and enter the following
+```
+example_hud:
+  layouts:
+    1:
+      name: example_layout
+      x: 50
+      y: 50
+
+head_hud:
+  layouts:
+    1:
+      name: head_layout
+      x: 0
+      y: 0
+```
+
+You've seen how to register defaults before, so register them
+
+2. When we reapply the resource pack...
+![](https://i.imgur.com/0xFDiH6.png)
+
+Yes. It's very likely gone.
+
+![](https://i.imgur.com/QF0VCf9.png)
+
+But it's not really gone, it's just doing something off-screen.
+
+3. Adjust the coordinates of the layout.
+```
+head_layout:
+  heads:
+    0:
+      name: example_head
+      x: 100
+      y: 100
+```
+
+![](https://i.imgur.com/55i8Djv.png)
+
