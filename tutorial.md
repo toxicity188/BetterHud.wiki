@@ -258,7 +258,7 @@ head_layout:
 When the GUI proportions change, the position is the same.
 
 
-## end
+## End
 You should have a good idea of the structure of BetterHud.
 
 Read the feature wiki and then try out the other features for yourself.
