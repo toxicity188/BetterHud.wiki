@@ -24,4 +24,11 @@ First of all, will get a TTF font and apply it.
 
 ![](https://i.imgur.com/r9TLnQR.png)
 
-For more information, see the following link [Link](https://github.com/toxicity188/BetterHud/wiki/fonts)
+3. In “texts/example.yml”, enter the following
+```
+example_font:
+  file: example.ttf
+  scale: 16
+```
+
+For more information, see the following [Link](https://github.com/toxicity188/BetterHud/wiki/fonts)
