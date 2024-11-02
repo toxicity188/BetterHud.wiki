@@ -144,9 +144,11 @@ Can just do “/hud reload” for the x-coordinate, but will need to reapply the
 
 ## 4. Putting head on the screen
 If you've made it this far, you should have a basic idea of the structure of the HUD.
+
 Yeah, that's just the way it is.
 
 1. Create a yml file in your heads folder and enter the following
+
 The pixel option indicates the size of the head pixels.
 ```
 example_head:
