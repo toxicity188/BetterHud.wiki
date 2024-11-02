@@ -245,9 +245,12 @@ head_layout:
   heads:
     0:
       name: example_head
-      x: 10
-      y: 10
+      x: 8
+      y: 60
 ```
 
-![](https://i.imgur.com/55i8Djv.png)
+![](https://i.imgur.com/s87YR08.png)
 
+![](https://i.imgur.com/s3sazWO.png)
+
+When the GUI proportions change, the position is the same.
