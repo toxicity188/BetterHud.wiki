@@ -103,4 +103,4 @@ which simply means that the character you type will be output as an image at tha
 
 When using multiple lines, all lines must have the same number of characters
 
-![](blob:https://imgur.com/f0f14ce1-f8e6-4203-8199-96d863805d0a)
+![](https://i.imgur.com/jMEQuJM.png)
