@@ -245,8 +245,8 @@ head_layout:
   heads:
     0:
       name: example_head
-      x: 100
-      y: 100
+      x: 10
+      y: 10
 ```
 
 ![](https://i.imgur.com/55i8Djv.png)
