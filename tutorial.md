@@ -143,3 +143,36 @@ Can just do “/hud reload” for the x-coordinate, but will need to reapply the
 ![](https://i.imgur.com/upwCcEy.png)
 
 ## 4. Putting head on the screen
+If you've made it this far, you should have a basic idea of the structure of the HUD.
+Yeah, that's just the way it is.
+
+1. Create a yml file in your heads folder and enter the following
+The pixel option indicates the size of the head pixels.
+```
+example_head:
+  pixel: 4
+```
+
+2. Back in layout, enter the following
+```example_layout:
+  texts:
+    1:
+      name: example_font
+      pattern: "[vault_money@t + 50]$"
+      x: 0
+      y: 0
+  images:
+    1:
+      name: example_image
+      x: 0
+      y: -10
+  heads:
+    0:
+      name: example_head
+      x: 0
+      y: 20
+
+```
+
+3. Reapply the resourcepack after “/hud reload”
+![](https://i.imgur.com/LChdp7m.png)
