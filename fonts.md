@@ -82,4 +82,25 @@ Latin alphabet always be included, and there are other language like this:
 
 
 ## bitmap font
+
+Use to easily import images as fonts.
+
 ![](https://i.imgur.com/HoZEyYd.png)
+
+```
+number_font:
+  type: bitmap
+  chars:
+    1:
+      file: "font/test.png"
+      codepoints:
+       - "abcdefgh"
+       - "12345678"
+```
+codepoint is a parameter used to output an image,
+
+which simply means that the character you type will be output as an image at that location.
+
+When using multiple lines, all lines must have the same number of characters
+
+![](https://proxy.spigotmc.org/0dec562e72b638618c43fd402a5e15546ffdd4c0?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2F097ec3a1-74d9-415d-b56c-050bde5d20aa)
