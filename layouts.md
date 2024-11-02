@@ -152,8 +152,8 @@ text_layout:
       scale: 0.5
       outline: true
       #deserialize-text: true
-      background: test
-      background-scale: 0.6
+      #background: test
+      #background-scale: 0.6
 ```
 ## name
 specifies the [font](https://github.com/toxicity188/BetterHud/wiki/fonts) to use.
