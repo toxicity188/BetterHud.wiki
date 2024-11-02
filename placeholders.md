@@ -185,6 +185,11 @@ parties_member:number
 parties_member_exclude_mine:number
 ```
 
+### Parties (return Boolean)
+```
+parties_is_leader
+```
+
 ## Fabric
 ### Default Listeners
 ```
