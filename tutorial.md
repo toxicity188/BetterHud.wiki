@@ -249,6 +249,8 @@ head_layout:
       y: 60
 ```
 
+4. Reapply the resourcepack after “/hud reload”
+
 ![](https://i.imgur.com/s87YR08.png)
 
 ![](https://i.imgur.com/s3sazWO.png)
