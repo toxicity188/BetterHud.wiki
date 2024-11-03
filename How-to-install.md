@@ -24,8 +24,7 @@ custom-font:
 Else if you have Oraxen installed, you can simply merge it by changing these settings in **BetterHud's** config.
 ``` yaml
 # BetterHud config.yml
-build-folder-location: Oraxen/pack #'BetterHud/build' by default
-clear-build-folder: false #true by default
+pack-type: none
 ```
 
 4. You should already have the plugin ready to work properly.
