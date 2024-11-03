@@ -87,12 +87,12 @@ has_permission:name (ex. has_permission:hud.hud)
 ```
 ### MMOCore Listeners
 ```
-mana
-stamina
-stellium
-experience
-cooldown_slot
-cooldown_skill
+mmocore_mana
+mmocore_stamina
+mmocore_stellium
+mmocore_experience
+mmocore_cooldown_slot
+mmocore_cooldown_skill
 ```
 ### MMOCore (return String)
 ```
