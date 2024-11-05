@@ -162,6 +162,7 @@ mythicmobs_aura_duration:arg
 ### MythicMobs (return Boolean)
 ```
 mythicmobs_has_aura:arg
+mythicmobs_is_mythicmob
 ```
 
 ### WorldGuard (return Boolean)
