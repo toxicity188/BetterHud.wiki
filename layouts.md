@@ -290,6 +290,10 @@ If a player's name is returned to the PAPI, display that player's head.
 
 ex. `follow: parties_member_exclude_mine:1`
 
+Certain PAPI can start at 0
+
+`mmocore_party_member_exclude_mine:0`
+
 ## fancy
 the head becomes three-dimensional
 
