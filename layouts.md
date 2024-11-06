@@ -145,7 +145,7 @@ text_layout:
       disable-number-format: false
       use-legacy-format: false
       pattern: "Lv. [mmocore_level]"
-      #follow: parties_member_exclude_mine:0
+      #follow: parties_member_exclude_mine:1
       align: center
       x: 10
       y: -10
@@ -236,7 +236,7 @@ format type : `bold <b>, obfuscated <obf>`
 ## follow
 If the player's name is returned as a PAPI, get the entered player's information for all PAPIs (pattern, conditions, etc.) used in that layout.
 
-ex. `follow: parties_member_exclude_mine:0`
+ex. `follow: parties_member_exclude_mine:1`
 
 ## outline
 whether or not to put a drop shadow on the text.
@@ -284,7 +284,7 @@ default: `1`
 ## follow
 If a player's name is returned to the PAPI, display that player's head.
 
-ex. `follow: parties_member_exclude_mine:0`
+ex. `follow: parties_member_exclude_mine:1`
 
 ## fancy
 the head becomes three-dimensional
