@@ -238,6 +238,9 @@ If the player's name is returned as a PAPI, get the entered player's information
 
 ex. `follow: parties_member_exclude_mine:1`
 
+Certain PAPI can start at 0
+`mmocore_party_member_exclude_mine:0`
+
 ## outline
 whether or not to put a drop shadow on the text.
 
