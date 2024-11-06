@@ -74,12 +74,19 @@ entity_dead : when player dies
 trigger-only papi
 
 ```
-entity_max_health
-entity_health
+(return string)
 entity_name
 entity_custom_name
 entity_type
+
+(return number)
+entity_max_health
+entity_health
+
+(return boolean)
 entity_dead
+has_off_hand
+has_main_hand
 ```
 
 # group
