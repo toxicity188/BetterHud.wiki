@@ -115,7 +115,7 @@ mmocore_stamina_percentage
 mmocore_stellium
 mmocore_max_stellium
 mmocore_stellium_percentage
-mmocore_party_count / _mmocore_party_member_count_
+mmocore_party_count / mmocore_party_member_count
 mmocore_guild_member_count
 mmocore_exp
 mmocore_max_exp
