@@ -27,4 +27,5 @@ This plugin has many features compare to MythicHUD.
 | support about client between 1.20.1 and 1.21.3 in one pack | no | **support** |
 | multi-line text | no | **support** |
 | relocate hotbar slot support | no | **support** |
-| easy to learn | no| **yes** |
+| easy to learn | no | **yes** |
+| be renamed even it is just a same source as before | yes | **no** |
