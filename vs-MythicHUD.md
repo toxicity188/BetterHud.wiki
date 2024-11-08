@@ -28,4 +28,4 @@ This plugin has many features compare to MythicHUD.
 | multi-line text | no | **support** |
 | relocate hotbar slot support | no | **support** |
 | easy to learn | no | **yes** |
-| be renamed even it is just a same source as before | yes | **no** |
+| be re-branded even it is just a same source as before | yes | **no** |
