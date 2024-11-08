@@ -1,3 +1,5 @@
+# Deprecated.
+In BetterHud 1.9, background will recreated. 
 
 can create a background image for your text.
 
