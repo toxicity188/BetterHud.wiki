@@ -11,6 +11,7 @@ This plugin has many features compare to MythicHUD.
 | ttf font | no | **support** |
 | text with emoji| no | **support** |
 | png sequence | no | **support** |
+| advanced placeholder | no | **support** |
 | animation support | no | **support** |
 | update | slow | **fast** |
 | display player's head | no | **support** |
@@ -20,6 +21,8 @@ This plugin has many features compare to MythicHUD.
 | dev-version publish | no | **support** |
 | folia support | no | **support** |
 | fabric support | no | **support** |
+| optimized resource pack size | no | **support** |
+| resource pack obfuscation | no | **support** |
 | mmocore and mmoitems support | no | **support** |
 | support about client between 1.20.1 and 1.21.3 in one pack | no | **support** |
 | multi-line text | no | **support** |
