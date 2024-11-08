@@ -10,8 +10,8 @@ The following plugin has these advantages when compared to HappyHUD.
 | png sequence support | no | **support** |
 | animation support | no | **support** |
 | update | slow | **fast** |
-| display player's head | no| **support** |
+| display player's head | no | **support** |
 | auto-merge with other plugin | no| **support** |
-| multi-line text | slow | **fast** |
+| multi-line text | no | **support** |
 | relocate hotbar slot support | no | **support** |
 | easy to learn | no| **yes** |
