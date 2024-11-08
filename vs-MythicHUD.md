@@ -11,6 +11,7 @@ The following plugin has these advantages when compared to HappyHUD.
 | animation support | no | **support** |
 | update | slow | **fast** |
 | display player's head | no | **support** |
+| multi-thread resource pack zip | no | **support** |
 | auto-merge with other plugin | no| **support** |
 | multi-line text | no | **support** |
 | relocate hotbar slot support | no | **support** |
