@@ -8,6 +8,7 @@ This plugin has many features compare to MythicHUD.
 | advanced popup | no | **support** |
 | compass | no | **support** |
 | ttf font support | no | **support** |
+| text with emoji support | no | **support** |
 | png sequence support | no | **support** |
 | animation support | no | **support** |
 | update | slow | **fast** |
