@@ -1,4 +1,4 @@
-The following plugin has these advantages when compared to HappyHUD.
+This plugin has many features compare to MythicHUD.
 
 |  | MythicHUD | **BetterHud**  
 |----------|----------|----------|
@@ -12,7 +12,8 @@ The following plugin has these advantages when compared to HappyHUD.
 | update | slow | **fast** |
 | display player's head | no | **support** |
 | multi-thread resource pack zip | no | **support** |
-| auto-merge with other plugin | no| **support** |
+| auto-merge with other plugin | no | **support** |
+| mmocore and mmoitems support | no | **support** |
 | multi-line text | no | **support** |
 | relocate hotbar slot support | no | **support** |
 | easy to learn | no| **yes** |
