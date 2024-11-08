@@ -16,7 +16,7 @@ This plugin has many features compare to MythicHUD.
 | display player's head | no | **support** |
 | multi-thread resource pack zip | no | **support** |
 | self-host | no | **support** |
-| auto-merge with other plugin | no | **support** |
+| auto-merge with Oraxen | no | **support** |
 | dev-version publish | no | **support** |
 | folia support | no | **support** |
 | fabric support | no | **support** |
