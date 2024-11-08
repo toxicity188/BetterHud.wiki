@@ -1,6 +1,6 @@
 The following plugin has these advantages when compared to HappyHUD.
 
-|  | HappyHUD | **BetterHud**  
+|  | MythicHUD | **BetterHud**  
 |----------|----------|----------|
 | cost | 20$ | **free** |
 | async task | no | **support** |
