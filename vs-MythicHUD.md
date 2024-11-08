@@ -13,6 +13,8 @@ This plugin has many features compare to MythicHUD.
 | display player's head | no | **support** |
 | multi-thread resource pack zip | no | **support** |
 | auto-merge with other plugin | no | **support** |
+| folia support | no | **support** |
+| fabric support | no | **support** |
 | mmocore and mmoitems support | no | **support** |
 | support about client between 1.20.4 and 1.21.3 in one pack | no | **support** |
 | multi-line text | no | **support** |
