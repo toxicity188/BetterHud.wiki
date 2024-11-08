@@ -4,11 +4,14 @@ The following plugin has these advantages when compared to HappyHUD.
 |----------|----------|----------|
 | cost | 20$ | **free** |
 | async task | no | **support** |
-| public API | no | **support** |
+| open source | no | **yes** |
 | advanced popup | no | **support** |
 | ttf font support | no | **support** |
+| png sequence support | no | **support** |
 | animation support | no | **support** |
 | update | slow | **fast** |
-| remove xp text support | no | **support** |
+| display player's head | no| **support** |
+| auto-merge with other plugin | no| **support** |
+| multi-line text | slow | **fast** |
 | relocate hotbar slot support | no | **support** |
-| easy to learn | no| **support** |
+| easy to learn | no| **yes** |
