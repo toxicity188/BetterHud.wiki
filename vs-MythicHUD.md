@@ -7,14 +7,14 @@ This plugin has many features compare to MythicHUD.
 | open source | no | **yes** |
 | advanced popup | no | **support** |
 | compass | no | **support** |
-| ttf font support | no | **support** |
-| text with emoji support | no | **support** |
-| png sequence support | no | **support** |
+| ttf font | no | **support** |
+| text with emoji| no | **support** |
+| png sequence | no | **support** |
 | animation support | no | **support** |
 | update | slow | **fast** |
 | display player's head | no | **support** |
 | multi-thread resource pack zip | no | **support** |
-| self-host support | no | **support** |
+| self-host | no | **support** |
 | auto-merge with other plugin | no | **support** |
 | folia support | no | **support** |
 | fabric support | no | **support** |
