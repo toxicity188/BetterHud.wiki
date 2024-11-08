@@ -5,6 +5,7 @@ This plugin has many features compare to MythicHUD.
 | cost | 20$ | **free** |
 | async task | no | **support** |
 | open source | no | **yes** |
+| Skript API | no | **support** |
 | advanced popup | no | **support** |
 | compass | no | **support** |
 | ttf font | no | **support** |
