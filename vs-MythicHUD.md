@@ -14,6 +14,7 @@ This plugin has many features compare to MythicHUD.
 | multi-thread resource pack zip | no | **support** |
 | auto-merge with other plugin | no | **support** |
 | mmocore and mmoitems support | no | **support** |
+| support about client between 1.20.4 and 1.21.3 in one pack | no | **support** |
 | multi-line text | no | **support** |
 | relocate hotbar slot support | no | **support** |
 | easy to learn | no| **yes** |
