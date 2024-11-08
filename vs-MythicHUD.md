@@ -4,6 +4,7 @@ This plugin has many features compare to MythicHUD.
 |----------|----------|----------|
 | cost | 20$ | **free** |
 | async task | no | **support** |
+| modern minecraft API usage | no | **yes** |
 | open source | no | **yes** |
 | Skript API | no | **support** |
 | advanced popup | no | **support** |
