@@ -14,6 +14,7 @@ This plugin has many features compare to MythicHUD.
 | update | slow | **fast** |
 | display player's head | no | **support** |
 | multi-thread resource pack zip | no | **support** |
+| self-host support | no | **support** |
 | auto-merge with other plugin | no | **support** |
 | folia support | no | **support** |
 | fabric support | no | **support** |
