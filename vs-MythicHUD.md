@@ -6,6 +6,7 @@ This plugin has many features compare to MythicHUD.
 | async task | no | **support** |
 | open source | no | **yes** |
 | advanced popup | no | **support** |
+| compass | no | **support** |
 | ttf font support | no | **support** |
 | png sequence support | no | **support** |
 | animation support | no | **support** |
