@@ -74,6 +74,9 @@ entity_dead : when player dies
 trigger-only papi
 
 ```
+(listener)
+entity_health
+
 (return string)
 entity_name
 entity_custom_name
