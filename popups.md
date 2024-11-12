@@ -89,10 +89,20 @@ entity_health
 entity_health_percentage
 entity_vehicle_health_percentage
 
+mythicmobs_aura_duration_reversed:arg
+mythicmobs_entity_current_cooldown:arg
+mythicmobs_entity_aura_stack:arg
+mythicmobs_entity_aura_max_duration:arg
+mythicmobs_entity_aura_duration:arg
+mythicmobs_entity_aura_duration_reversed:arg
+
 (return boolean)
 entity_dead
 has_off_hand
 has_main_hand
+
+mythicmobs_entity_has_aura:arg
+
 ```
 
 # group
