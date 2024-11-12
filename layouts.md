@@ -283,6 +283,20 @@ adjust the scale of the background.
 
 default: `1`
 
+## Multi Lines
+![](https://i.imgur.com/cZbBJid.png)
+
+### ...
+line / 1
+
+split-width / pixel limit per line
+
+line-align / center
+
+line-width, split-width, line-align
+
+can use '\n' inside the pattern to arbitrarily skip to the next line
+
 # heads layout
 [heads documentation](https://github.com/toxicity188/BetterHud/wiki/heads)
 ## follow
