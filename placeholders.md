@@ -157,6 +157,8 @@ mythicmobs_current_cooldown:arg
 mythicmobs_aura_stack:arg
 mythicmobs_aura_max_duration:arg
 mythicmobs_aura_duration:arg
+mythicmobs_aura_duration_reversed:arg
+
 ```
 
 ### MythicMobs (return Boolean)
