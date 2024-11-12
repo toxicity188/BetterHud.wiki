@@ -17,6 +17,7 @@
   - [deserialize-text](https://github.com/toxicity188/BetterHud/wiki/layouts#deserialize-text)
   - [background](https://github.com/toxicity188/BetterHud/wiki/layouts#background)
   - [background-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#background-scale)
+  - [Multi Lines](https://github.com/toxicity188/BetterHud/wiki/layouts#multi-lines)
 - [heads layout](https://github.com/toxicity188/BetterHud/wiki/layouts#heads-layout)
   - [follow](https://github.com/toxicity188/BetterHud/wiki/layouts#follow-1)
   - [fancy](https://github.com/toxicity188/BetterHud/wiki/layouts#fancy)
