@@ -286,6 +286,19 @@ default: `1`
 ## Multi Lines
 ![](https://i.imgur.com/cZbBJid.png)
 
+```
+test_text:
+  texts:
+    1:
+      ...
+      pattern: |
+       line1
+       line2
+      line-align: center
+      line: 5
+      split-width: 300
+```
+
 ### ...
 line / 1
 
