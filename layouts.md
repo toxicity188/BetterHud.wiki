@@ -298,6 +298,7 @@ test_text:
        line3
        line4
        line5
+      #pattern: Minecraft is a 3D sandbox adventure game developed by Mojang Studios where players can interact with a fully customizable three-dimensional world made of blocks and entities. Its diverse gameplay options allow players to choose the way they play, creating countless possibilities.
       line-align: center
       line: 5
       split-width: 300
