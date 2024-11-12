@@ -284,7 +284,7 @@ adjust the scale of the background.
 default: `1`
 
 ## Multi Lines
-![](https://i.imgur.com/cZbBJid.png)
+![](https://i.imgur.com/xL0lI3g.png)
 
 ```
 test_text:
@@ -294,21 +294,35 @@ test_text:
       pattern: |
        line1
        line2
+       line3
+       line4
+       line5
       line-align: center
       line: 5
       split-width: 300
+      line-width: 20
 ```
 
-### ...
-line / 1
-
-split-width / pixel limit per line
-
-line-align / center
-
-line-width, split-width, line-align
-
 can use '\n' inside the pattern to arbitrarily skip to the next line
+
+### line
+how many multilines to display at most
+
+default: `1`
+
+### split-width
+Pixel length to go to the next line
+
+It is independent of the number of characters and considers the pixel length of each character.
+
+### line-align
+this refers to how the multi line should be aligned.
+
+types: `left`, `center`, `right`
+
+### line-width
+spacing between lines and lines
+
 
 # heads layout
 [heads documentation](https://github.com/toxicity188/BetterHud/wiki/heads)
