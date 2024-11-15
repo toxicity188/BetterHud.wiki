@@ -146,6 +146,7 @@ text_layout:
       disable-number-format: false
       use-legacy-format: false
       pattern: "Lv. [mmocore_level]"
+      #emoji-scale: 1
       #follow: parties_member_exclude_mine:1
       align: center
       x: 10
@@ -233,6 +234,19 @@ format type : `bold <b>, obfuscated <obf>`
 ![](https://i.imgur.com/rBn9ONM.png)
 
 ![](https://i.imgur.com/SEFS5XA.png)
+
+## emoji-scale
+Adjust the scale of the glyph within the layout.
+
+default: `1`
+
+***
+layout `scale` option adjusts both text and glyphs across the layout,
+
+while the font feature allows you to adjust the scale of each glyph individually.
+
+`emoji-scale` option adjusts the size of all glyphs within the layout.
+
 
 ## follow
 If the player's name is returned as a PAPI, get the entered player's information for all PAPIs (pattern, conditions, etc.) used in that layout.
