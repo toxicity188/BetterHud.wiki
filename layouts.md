@@ -12,7 +12,7 @@
   - [disable-number-format](https://github.com/toxicity188/BetterHud/wiki/layouts#disable-number-format)
   - [use-legacy-format](https://github.com/toxicity188/BetterHud/wiki/layouts#use-legacy-format)
   - [pattern](https://github.com/toxicity188/BetterHud/wiki/layouts#pattern)
-  - [emoji scale](https://github.com/toxicity188/BetterHud/wiki/layouts#emoji-scale)
+  - [emoji-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#emoji-scale)
   - [follow](https://github.com/toxicity188/BetterHud/wiki/layouts#follow)
   - [outline](https://github.com/toxicity188/BetterHud/wiki/layouts#outline)
   - [deserialize-text](https://github.com/toxicity188/BetterHud/wiki/layouts#deserialize-text)
