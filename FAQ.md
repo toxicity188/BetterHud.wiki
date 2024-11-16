@@ -58,7 +58,7 @@ It's a problem with that font. need to replace it with a different font
 
 the shader core files that betterhud is using.
 
-`rendertype_entity_cutout.vsh`, `rendertype_entity_translucent_cull.vsh`, `rendertype_text.vsh`
+`rendertype_entity_cutout.vsh`, `rendertype_entity_translucent_cull.vsh`, `rendertype_text.vsh`, 'block.fsh', 'block.vsh', 'item.fsh', 'item.vsh', 'text.vsh', 'text.fsh'
 
 the resourcepack for betterhud was not merged properly, resulting in only some shader cores being applied.
 
