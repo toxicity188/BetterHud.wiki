@@ -66,7 +66,7 @@ this happens when you make a mistake in the itemsadder, or when the itemsadder h
 
 check and resolve the console error caused by a configuration error in itemsadder, or delete all shader core files that are duplicated with betterhud in the folders included in “merge_other_plugins_resourcepacks_folders” or in "itemsadder/contents"
 
-# When put the PlaceholderAPI in pattern, the layout disappeared.
+# When I displayed the PAPI, the entire HUD disappeared.
 
 Be aware of legacy format in PlaceholderAPI.
 
