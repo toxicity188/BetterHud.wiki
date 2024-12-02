@@ -14,7 +14,7 @@ This plugin has many features compare to MythicHUD.
 | png sequence | no | **support** |
 | advanced placeholder | no | **support** |
 | animation support | no | **support** |
-| update | slow | **fast** |
+| update | too slow | **fast** |
 | display player's head | no | **support** |
 | multi-thread resource pack zip | no | **support** |
 | self-host | no | **support** |
