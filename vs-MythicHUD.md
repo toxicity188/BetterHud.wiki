@@ -18,13 +18,13 @@ This plugin has many features compare to MythicHUD.
 | display player's head | no | **support** |
 | multi-thread resource pack zip | no | **support** |
 | self-host | no | **support** |
-| auto-merge with Nexo or Polymer | no | **support** |
+| auto-merge with Nexo, Oraxen or Polymer | no | **support** |
 | public dev-version publish | no | **support** |
 | folia support | no | **support** |
 | fabric support | no | **support** |
 | optimized resource pack size | no | **support** |
 | resource pack obfuscation | no | **support** |
-| mmocore and mmoitems support | no | **support** |
+| mmocore and mmoitems addon| no | **support** |
 | support about client between 1.20.1 and 1.21.3 in one pack | no | **support** |
 | multi-line text | no | **support** |
 | relocate hotbar slot support | no | **support** |
