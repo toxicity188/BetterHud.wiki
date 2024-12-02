@@ -19,7 +19,7 @@ This plugin has many features compare to MythicHUD.
 | multi-thread resource pack zip | no | **support** |
 | self-host | no | **support** |
 | auto-merge with Nexo or Polymer | no | **support** |
-| dev-version publish | no | **support** |
+| public dev-version publish | no | **support** |
 | folia support | no | **support** |
 | fabric support | no | **support** |
 | optimized resource pack size | no | **support** |
