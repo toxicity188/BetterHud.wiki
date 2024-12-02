@@ -6,6 +6,7 @@ This plugin has many features compare to MythicHUD.
 | async task | no | **support** |
 | modern minecraft API usage | no | **yes** |
 | open source | no | **yes** |
+| comfortable non-alphabet language support | no | **yes** |
 | Skript API | no | **support** |
 | advanced popup | no | **support** |
 | compass | no | **support** |
