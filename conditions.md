@@ -10,7 +10,7 @@ layout:
           operation: '>='
           gate: or
 ```
-can use it almost anywhere: images, layouts (text layout, image layout), popups, huds, etc.
+can use it almost anywhere: images, layouts (text layout, image layout), popups, etc.
 
 displayed when the condition is met.
 
