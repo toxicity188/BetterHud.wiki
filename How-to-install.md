@@ -21,7 +21,7 @@ custom-font:
   enabled: false
 ```
 
-Else if you have Oraxen installed, you can simply merge it by changing these settings in **BetterHud's** config.
+Else if you have Nexo installed, you can simply merge it by changing these settings in **BetterHud's** config.
 ``` yaml
 # BetterHud config.yml
 pack-type: none
