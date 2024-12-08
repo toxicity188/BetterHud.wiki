@@ -28,7 +28,7 @@ Link: https://github.com/toxicity188/BetterHud/wiki/How-to-install
 ``` yaml
 #shader.yml file
 hotbar:
-	disable: false #true by default
+  disable: false #true by default
 ```
 and `config.yml` to:
 ``` yaml
