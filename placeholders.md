@@ -141,7 +141,7 @@ mmocore_bounded_slot:arg
 
 ### MMOItems (return String)
 ```
-mmoitems_mainhand_skill:arg
+mmoitems_mainhand_skill:mode (ex. mmoitems_mainhand_skill:LEFT_CLICK)
 ```
 
 ### MythicMobs (return String)
