@@ -51,6 +51,7 @@ absorption
 ```
 name
 gamemode
+world
 ```
 ### Default (return Number)
 ```
@@ -209,6 +210,7 @@ absorption
 ```
 name
 gamemode
+world
 ```
 
 ### Default (return Number)
