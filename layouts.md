@@ -112,7 +112,7 @@ Default: `1`
 
 ## color-overrides
 
-![](https://i.imgur.com/aXy9GUE.gif)
+![](https://i.imgur.com/8P8x24b.gif)
 
 can override the colors in the layout.
 
