@@ -112,7 +112,7 @@ Default: `1`
 
 ## color-overrides
 
-![](https://i.imgur.com/8P8x24b.gif)
+![](https://cdn.discordapp.com/attachments/1206954674272600064/1312391095925342278/2024_11_30_20_59_33_463.gif?ex=676f42b4&is=676df134&hm=3abb38fb192830dbaf037534f18b618298aa9526d97f5bd55730cbecbf0edda3&)
 
 can override the colors in the layout.
 
