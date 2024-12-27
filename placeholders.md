@@ -81,6 +81,8 @@ vehicle_max_health_with_absorption
 vehicle_health_percentage
 vehicle_air
 vehicle_max_air
+
+popup-index
 ```
 ### Default (return Boolean)
 ```
@@ -242,6 +244,8 @@ vehicle_health_percentage
 
 vehicle_air
 vehicle_max_air
+
+popup-index
 ```
 
 ### Default (return Boolean)
