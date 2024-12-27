@@ -79,6 +79,7 @@ vehicle_health
 vehicle_max_health
 vehicle_max_health_with_absorption
 vehicle_health_percentage
+entity_vehicle_health_percentage
 vehicle_air
 vehicle_max_air
 
@@ -89,6 +90,9 @@ popup-index
 dead
 frozen
 has_permission:name (ex. has_permission:hud.hud)
+
+has_main_hand
+has_off_hand
 ```
 ### MMOCore Listeners
 ```
@@ -253,6 +257,9 @@ popup-index
 dead
 frozen
 has_permission:arg
+
+has_main_hand
+has_off_hand
 ```
 
 ### [placeholder-api (return String)](https://modrinth.com/mod/placeholder-api)
