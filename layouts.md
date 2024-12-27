@@ -5,6 +5,7 @@
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
   - [align](https://github.com/toxicity188/BetterHud/wiki/layouts#align)
   - [opacity](https://github.com/toxicity188/BetterHud/wiki/layouts#opacity)
+  - [color-overrides]
 - [images layout](https://github.com/toxicity188/BetterHud/wiki/layouts#images-layout)
   - [stack](https://github.com/toxicity188/BetterHud/wiki/layouts#stack)
 - [texts layout](https://github.com/toxicity188/BetterHud/wiki/layouts#texts-layout)
@@ -108,6 +109,20 @@ Adjust the opacity.
 Range: 0–1
 
 Default: `1`
+
+## color-overrides
+![](https://i.imgur.com/aXy9GUE.gif)
+can override the colors in the layout.
+
+```
+test_layout:
+  color-overrides:
+    1:
+      color: "#FF8080"
+  heads:
+    ...
+```
+
 
 # images layout
 
