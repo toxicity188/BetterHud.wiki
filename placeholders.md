@@ -79,7 +79,6 @@ vehicle_health
 vehicle_max_health
 vehicle_max_health_with_absorption
 vehicle_health_percentage
-entity_vehicle_health_percentage
 vehicle_air
 vehicle_max_air
 
