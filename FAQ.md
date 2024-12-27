@@ -69,7 +69,7 @@ Even if it is plainly printed in white, it may be color-coded like "&fText", "§
 
 This issue can be caused by the following
 
-1. text layout has `use-legacy-format` set to `false` (default: `true`)
+1. text layout has `use-legacy-format` set to `false`
 2. legacy-serializer in `config.yml` contains legacy characters of a different type than the one set.
 
 This is usually caused by issue 2. If you encounter this error, try applying a different type and restarting the server.
