@@ -66,6 +66,8 @@ absorption
 max_health_with_absorption
 health_percentage
 level
+last_health
+last_health_percentage
 
 potion_effect_duration:name (ex. potion_effect_duration:blindness)
 
@@ -224,6 +226,9 @@ max_health
 absorption
 max_health_with_absorption
 health_percentage
+last_health
+last_health_percentage
+
 level
 air
 max_air
