@@ -86,6 +86,9 @@ entity_type
 entity_max_health
 entity_health
 
+entity_last_health
+entity_last_health_percentage
+
 entity_health_percentage
 entity_vehicle_health_percentage
 
