@@ -90,6 +90,10 @@ ex. `align: center`
 
 ![](https://i.imgur.com/SJZ1sBv.png)
 
+## opacity
+Adjust the opacity.
+Range: 0–1
+Default: `1`
 
 # images layout
 
