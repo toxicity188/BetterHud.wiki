@@ -6,7 +6,7 @@
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
   - [align](https://github.com/toxicity188/BetterHud/wiki/layouts#align)
   - [opacity](https://github.com/toxicity188/BetterHud/wiki/layouts#opacity)
-  - [color-overrides]
+  - [color-overrides](https://github.com/toxicity188/BetterHud/wiki/layouts#color-overrides)
 - [images layout](https://github.com/toxicity188/BetterHud/wiki/layouts#images-layout)
   - [stack](https://github.com/toxicity188/BetterHud/wiki/layouts#stack)
 - [texts layout](https://github.com/toxicity188/BetterHud/wiki/layouts#texts-layout)
