@@ -19,6 +19,10 @@ effects:
 
 custom-font:
   enabled: false
+
+
+pre_1_21_2_shaders_fix:
+  enabled: false
 ```
 
 Else if you have Nexo installed, you can simply merge it by changing these settings in **BetterHud's** config.
