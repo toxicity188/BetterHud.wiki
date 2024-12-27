@@ -1,6 +1,7 @@
 - [Common Options](https://github.com/toxicity188/BetterHud/wiki/layouts#common-options)
   - [scale](https://github.com/toxicity188/BetterHud/wiki/layouts#scale)
   - [render-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#render-scale)
+  - [static-scale]
   - [layer](https://github.com/toxicity188/BetterHud/wiki/layouts#layer)
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
   - [align](https://github.com/toxicity188/BetterHud/wiki/layouts#align)
@@ -69,6 +70,11 @@ render-scale:
   x: 0.5
   y: 0.5
 ```
+
+## static-scale
+Keep the same size regardless of the GUI scale.
+
+default: `false`
 
 ## layer
 priority to display when overlapping.
