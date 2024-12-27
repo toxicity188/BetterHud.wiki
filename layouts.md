@@ -1,5 +1,6 @@
 - [Common Options](https://github.com/toxicity188/BetterHud/wiki/layouts#common-options)
   - [scale](https://github.com/toxicity188/BetterHud/wiki/layouts#scale)
+  - [render-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#render-scale)
   - [layer](https://github.com/toxicity188/BetterHud/wiki/layouts#layer)
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
   - [align](https://github.com/toxicity188/BetterHud/wiki/layouts#align)
@@ -57,6 +58,16 @@ you can increase and decrease the size.
 default : 1
 
 ex. `scale: 0.5`
+
+## render-scale
+
+can scale x-coord and y-coord independently.
+
+```
+render-scale:
+  x: 0.5
+  y: 0.5
+```
 
 ## layer
 priority to display when overlapping.
