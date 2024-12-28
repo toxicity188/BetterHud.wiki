@@ -3,7 +3,7 @@ This plugin has many features compared to MythicHUD.
 |  | MythicHUD | **BetterHud**  
 |----------|----------|----------|
 | cost | $20 | **free** |
-| async task | ❌ | ✅ |
+| safe TPS | ❌ | ✅ |
 | modern minecraft API usage | ❌ | ✅ |
 | open source | ❌ | ✅ |
 | comfortable non-alphabet language support | ❌ | ✅ |
