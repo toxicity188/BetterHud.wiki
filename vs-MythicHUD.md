@@ -26,7 +26,7 @@ This plugin has many features compared to MythicHUD.
 | optimized resource pack size | ❌ | ✅ |
 | resource pack obfuscation | ❌ | ✅ |
 | mmocore and mmoitems addon| ❌ | ✅ |
-| client support between 1.20.1-1.21.3 in one pack | ❌ | ✅ |
+| client support between 1.20.1-1.21.4 in one pack | ❌ | ✅ |
 | multi-line text | ❌ | ✅ |
 | relocate hotbar slot support | ❌ | ✅ |
 | easy to learn | ❌ | ✅ |
