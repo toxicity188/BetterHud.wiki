@@ -1,5 +1,5 @@
-Since we have a reasonable data of BetterHud's preformance, (From some server with over 500 average user)  
-I want to notice you to BetterHud's performance and how to optimize it.
+Since we have a reasonable data of BetterHud's preformance, (From server with over 500 average user)  
+I want to notice you about BetterHud's performance and how to optimize it.
 
 A summary is here:
 ```
