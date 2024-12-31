@@ -69,9 +69,10 @@ can scale x-coord and y-coord independently.
 render-scale:
   x: 0.5
   y: 0.5
+  #static-scale: true
 ```
 
-## static-scale
+### static-scale
 Keep the same size regardless of the GUI scale.
 
 default: `false`
