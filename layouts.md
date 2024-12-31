@@ -1,7 +1,7 @@
 - [Common Options](https://github.com/toxicity188/BetterHud/wiki/layouts#common-options)
   - [scale](https://github.com/toxicity188/BetterHud/wiki/layouts#scale)
   - [render-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#render-scale)
-  - [static-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#static-scale)
+    - [static-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#static-scale)
   - [layer](https://github.com/toxicity188/BetterHud/wiki/layouts#layer)
   - [x,y coordinates](https://github.com/toxicity188/BetterHud/wiki/layouts#xy-coordinates)
   - [align](https://github.com/toxicity188/BetterHud/wiki/layouts#align)
