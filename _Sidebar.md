@@ -22,3 +22,6 @@
 
 # Tips
 - [Optimization](https://github.com/toxicity188/BetterHud/wiki/Optimization-Tip)
+
+# Other Language
+- [Chinese (简体中文)](https://plugins.yizhan.wiki/BetterHud/intro)
