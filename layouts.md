@@ -75,6 +75,8 @@ render-scale:
 ### static-scale
 Keep the same size regardless of the GUI scale.
 
+When using this option, it is not recommended to set coordinates in the layout; instead, configure them through the coordinates in the HUD settings.
+
 default: `false`
 
 ## layer
