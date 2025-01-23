@@ -18,6 +18,7 @@
   - [pattern](https://github.com/toxicity188/BetterHud/wiki/layouts#pattern)
   - [emoji-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#emoji-scale)
   - [follow](https://github.com/toxicity188/BetterHud/wiki/layouts#follow)
+  - [cancel-if-follower-not-exists](https://github.com/toxicity188/BetterHud/wiki/layouts#cancel-if-follower-not-exists)
   - [outline](https://github.com/toxicity188/BetterHud/wiki/layouts#outline)
   - [deserialize-text](https://github.com/toxicity188/BetterHud/wiki/layouts#deserialize-text)
   - [background](https://github.com/toxicity188/BetterHud/wiki/layouts#background)
@@ -25,6 +26,7 @@
   - [multi lines](https://github.com/toxicity188/BetterHud/wiki/layouts#multi-lines)
 - [heads layout](https://github.com/toxicity188/BetterHud/wiki/layouts#heads-layout)
   - [follow](https://github.com/toxicity188/BetterHud/wiki/layouts#follow-1)
+  - [cancel-if-follower-not-exists](https://github.com/toxicity188/BetterHud/wiki/layouts#cancel-if-follower-not-exists-1)
   - [fancy](https://github.com/toxicity188/BetterHud/wiki/layouts#fancy)
 - [animations](https://github.com/toxicity188/BetterHud/wiki/layouts#animations)
   - [type](https://github.com/toxicity188/BetterHud/wiki/layouts#type)
@@ -193,6 +195,7 @@ text_layout:
       pattern: "Lv. [mmocore_level]"
       #emoji-scale: 1
       #follow: parties_member_exclude_mine:1
+      #cancel-if-follower-not-exists: true
       align: center
       x: 10
       y: -10
@@ -302,7 +305,7 @@ Certain PAPI can start at 0
 
 `mmocore_party_member_exclude_mine:0`
 
-### cancel-if-follower-not-exists
+## cancel-if-follower-not-exists
 An option to confirm whether to retrieve when the follow target is offline.
 
 default: `false`
@@ -401,7 +404,7 @@ Certain PAPI can start at 0
 
 `mmocore_party_member_exclude_mine:0`
 
-### cancel-if-follower-not-exists
+## cancel-if-follower-not-exists
 An option to confirm whether to retrieve when the follow target is offline.
 
 default: `false`
