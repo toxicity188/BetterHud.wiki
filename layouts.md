@@ -195,7 +195,7 @@ text_layout:
       pattern: "Lv. [mmocore_level]"
       #emoji-scale: 1
       #follow: parties_member_exclude_mine:1
-      #cancel-if-follower-not-exists: true
+      #cancel-if-follower-not-exists: false
       align: center
       x: 10
       y: -10
@@ -308,7 +308,7 @@ Certain PAPI can start at 0
 ## cancel-if-follower-not-exists
 An option to confirm whether to retrieve when the follow target is offline.
 
-default: `false`
+default: `true`
 
 ## outline
 whether or not to put a drop shadow on the text.
@@ -407,7 +407,7 @@ Certain PAPI can start at 0
 ## cancel-if-follower-not-exists
 An option to confirm whether to retrieve when the follow target is offline.
 
-default: `false`
+default: `true`
 
 ## fancy
 the head becomes three-dimensional
