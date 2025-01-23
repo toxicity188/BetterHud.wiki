@@ -302,6 +302,11 @@ Certain PAPI can start at 0
 
 `mmocore_party_member_exclude_mine:0`
 
+### cancel-if-follower-not-exists
+An option to confirm whether to retrieve when the follow target is offline.
+
+default: `false`
+
 ## outline
 whether or not to put a drop shadow on the text.
 
@@ -395,6 +400,11 @@ ex. `follow: parties_member_exclude_mine:1`
 Certain PAPI can start at 0
 
 `mmocore_party_member_exclude_mine:0`
+
+### cancel-if-follower-not-exists
+An option to confirm whether to retrieve when the follow target is offline.
+
+default: `false`
 
 ## fancy
 the head becomes three-dimensional
