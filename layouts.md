@@ -24,6 +24,8 @@
   - [background](https://github.com/toxicity188/BetterHud/wiki/layouts#background)
   - [background-scale](https://github.com/toxicity188/BetterHud/wiki/layouts#background-scale)
   - [multi lines](https://github.com/toxicity188/BetterHud/wiki/layouts#multi-lines)
+  - [placeholder-option](https://github.com/toxicity188/BetterHud/wiki/layouts#placeholder-option)
+  - [placeholder-string-format](https://github.com/toxicity188/BetterHud/wiki/layouts#placeholder-string-format)
 - [heads layout](https://github.com/toxicity188/BetterHud/wiki/layouts#heads-layout)
   - [follow](https://github.com/toxicity188/BetterHud/wiki/layouts#follow-1)
   - [cancel-if-follower-not-exists](https://github.com/toxicity188/BetterHud/wiki/layouts#cancel-if-follower-not-exists-1)
