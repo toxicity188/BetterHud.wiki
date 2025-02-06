@@ -193,6 +193,11 @@ text_layout:
       disable-number-format: false
       use-legacy-format: false
       pattern: "Lv. [mmocore_level]"
+      #placeholder-option:
+      #  evaluate: t * 100
+      #  join: " "
+      #placeholder-string-format:
+      #  number: "#,###"
       #emoji-scale: 1
       #follow: parties_member_exclude_mine:1
       #cancel-if-follower-not-exists: false
@@ -392,6 +397,34 @@ types: `left`, `center`, `right`
 ### line-width
 spacing between lines and lines
 
+
+## placeholder-option
+```
+      pattern: "[health_percentage]%"
+       placeholder-option:
+        evaluate: t * 100
+        join: " "
+```
+This option applies only to PAPI.
+
+The [health_percentage] PAPI returns a value between 0 and 1.
+
+When used as in the example, multiplying by 100 converts it to a value between 0 and 100.
+
+
+The join option allows you to define the content between PAPI values.
+
+in the given example, it results in spaces, producing output like `1 0 0`
+
+## placeholder-string-format
+```
+      pattern: "[health_percentage]%"
+      placeholder-string-format:
+        number: "#,###"
+```
+This option applies only to PAPI.
+
+If PAPI returns a number, you can specify its format.
 
 # heads layout
 [heads documentation](https://github.com/toxicity188/BetterHud/wiki/heads)
