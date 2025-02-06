@@ -12,6 +12,7 @@ listener is used to create a variable bar, such as health.
   - [class (default)](https://github.com/toxicity188/BetterHud/wiki/images#class-default)
   - [class (compatible)](https://github.com/toxicity188/BetterHud/wiki/images#class-compatible)
 - [type: sequence](https://github.com/toxicity188/BetterHud/wiki/images#type-sequence)
+- [children](https://github.com/toxicity188/BetterHud/wiki/images#children)
 
 # type: single
 
@@ -119,3 +120,31 @@ test_gif:
 ## stack
 can use this feature to implement a vanilla minecraft hud. [LINK](https://github.com/toxicity188/BetterHud/wiki/layouts#stack)
 ![](https://i.imgur.com/oRAQRe1.gif)
+
+# children
+```
+children_full:
+  type: single
+  file: "children/full.png" #parent image
+  setting:
+    children: #define the children you want use.
+      - children_half
+      - children_container
+    children-mapper: #replace the image to child if this condition is matched.
+      children_container:
+        1:
+          first: health_percentage
+          second: 0.33
+          operation: "<"
+      children_half:
+        1:
+          first: health_percentage
+          second: 0.66
+          operation: "<"
+children_half:
+  type: single
+  file: "children/half.png"
+children_container:
+  type: single
+  file: "children/container.png"
+```
