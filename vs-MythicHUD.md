@@ -19,7 +19,7 @@ This plugin has many features compared to MythicHUD.
 | display player heads | ❌ | ✅ |
 | multi-thread resource pack zip | ❌ | ✅ |
 | selfhost support | ❌ | ✅ |
-| auto-merge with Nexo or Polymer | ❌ | ✅ |
+| auto-merge with Polymer, Oraxen or Nexo | ❌ | ✅ |
 | public dev-version publish | ❌ | ✅ |
 | folia support | ❌ | ✅ |
 | fabric support | ❌ | ✅ |
