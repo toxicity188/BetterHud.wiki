@@ -55,6 +55,11 @@ layout:
       y: -10
       scale: 0.5
       layer: 1
+      #render-scale:
+      #  x: 4
+      #  y: 1.5
+      #  static-scale: false
+
 ```
 ## scale
 applies to images and text.
