@@ -157,7 +157,7 @@ image_layout:
     2:
     ...
 ```
-load the images you set in the [images](https://github.com/toxicity188/BetterHud/wiki/images#type-single) folder.
+load the images you set in the [images](https://github.com/toxicity188/BetterHealthBar3/wiki/images) folder.
 
 ## stack
 ```
