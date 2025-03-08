@@ -145,6 +145,7 @@ mmocore_casting_slot:arg
 mmocore_is_casting_mode
 mmocore_bounded_skill:arg
 mmocore_bounded_slot:arg
+mmocore_is_loaded
 ```
 
 ### MMOItems (return String)
@@ -157,6 +158,7 @@ mmoitems_mainhand_skill:mode (ex. mmoitems_mainhand_skill:LEFT_CLICK)
 mythicmobs_caster_variable:arg
 mythicmobs_target_variable:arg
 mythicmobs_world_variable:arg
+mythicmobs_entity_id
 ```
 
 ### MythicMobs (return Number)
