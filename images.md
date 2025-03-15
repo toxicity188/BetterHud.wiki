@@ -123,6 +123,7 @@ test_gif:
 ### setting - animation-type
 
 types: loop, play_once
+
 default: `loop`
 
 If set to `loop`, it will play infinitely.
