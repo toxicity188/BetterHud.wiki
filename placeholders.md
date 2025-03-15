@@ -88,6 +88,7 @@ popup-index
 ```
 dead
 frozen
+burning
 has_permission:name (ex. has_permission:hud.hud)
 
 has_main_hand
@@ -257,6 +258,7 @@ popup-index
 ```
 dead
 frozen
+burning
 has_permission:arg
 
 has_main_hand
