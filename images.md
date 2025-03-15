@@ -103,7 +103,13 @@ test_gif:
     - test/test_00008.png
     - test/test_00009.png
     - test/test_00010.png
+  #setting:
+  #  animation-type: play_once
 ```
+## setting
+### animation-type
+
+
 can set the duration on a per-frame basis.
 
 The units are ticks and are as follows
