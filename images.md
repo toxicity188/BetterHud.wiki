@@ -106,9 +106,6 @@ test_gif:
   #setting:
   #  animation-type: play_once
 ```
-## setting
-### animation-type
-
 
 can set the duration on a per-frame basis.
 
@@ -122,6 +119,18 @@ test_gif:
     - test/test_00002.png:2
 ```
 4 ticks, then 1 tick, then 2 ticks, and so on, for a total of 7 ticks.
+
+### setting - animation-type
+
+types: loop, play_once
+default: `loop`
+
+If set to `loop`, it will play infinitely.
+
+If set to `play-once`, it will not loop and will play only once.
+
+This feature is useful for popups.
+
 ## stack
 can use this feature to implement a vanilla minecraft hud. [LINK](https://github.com/toxicity188/BetterHud/wiki/layouts#stack)
 ![](https://i.imgur.com/oRAQRe1.gif)
