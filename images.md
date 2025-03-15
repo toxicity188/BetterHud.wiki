@@ -121,7 +121,7 @@ test_gif:
 4 ticks, then 1 tick, then 2 ticks, and so on, for a total of 7 ticks.
 
 ## setting
-###animation-type
+### animation-type
 
 types: loop, play_once
 
