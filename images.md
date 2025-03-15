@@ -125,7 +125,7 @@ test_gif:
 types: loop, play_once
 
 default: `loop`
-
+***
 If set to `loop`, it will play infinitely.
 
 If set to `play-once`, it will not loop and will play only once.
