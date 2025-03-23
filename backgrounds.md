@@ -12,12 +12,12 @@ backgrounds
     └── example1
         └── left.png
         └── body.png
-        └── rifgt.png
+        └── right.png
 └── example2.yml
     └── example2
         └── left.png
         └── body.png
-        └── rifgt.png
+        └── right.png
 ...
 ```
 
