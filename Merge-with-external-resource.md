@@ -23,7 +23,7 @@ effects:
   text-effects:
     enabled: false
 ```
-And you should set **effects.text-effects.enabled* to false in ItemsAdder's config.
+And you should set **effects.text-effects.enabled** to false in ItemsAdder's config.
 
 ### Nexo
 ```yaml
