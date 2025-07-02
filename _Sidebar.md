@@ -2,7 +2,6 @@
 - [Step 1. What is BetterHud?](https://github.com/toxicity188/BetterHud/wiki/What-is-BetterHud%3F)
 - [Step 2. vs MythicHUD](https://github.com/toxicity188/BetterHud/wiki/vs-MythicHUD)
 - [Step 3. How to install](https://github.com/toxicity188/BetterHud/wiki/How-to-install)
-- [FAQ](https://github.com/toxicity188/BetterHud/wiki/FAQ)
 - [commands](https://github.com/toxicity188/BetterHud/wiki/commands)
 
 # Tutorial
@@ -19,6 +18,9 @@
 - [layouts](https://github.com/toxicity188/BetterHud/wiki/layouts)
 - [huds](https://github.com/toxicity188/BetterHud/wiki/huds)
 - [popups](https://github.com/toxicity188/BetterHud/wiki/popups)
+
+# FAQ
+- [General](https://github.com/toxicity188/BetterHud/wiki/General-FAQ)
 
 # Tips
 - [Optimization](https://github.com/toxicity188/BetterHud/wiki/Optimization-Tip)
