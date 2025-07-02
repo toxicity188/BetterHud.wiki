@@ -21,6 +21,7 @@
 
 # FAQ
 - [General](https://github.com/toxicity188/BetterHud/wiki/General-FAQ)
+- [Merge with external resource](https://github.com/toxicity188/BetterHud/wiki/Merge-with-external-resource)
 
 # Tips
 - [Optimization](https://github.com/toxicity188/BetterHud/wiki/Optimization-Tip)
