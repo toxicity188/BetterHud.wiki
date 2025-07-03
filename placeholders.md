@@ -265,7 +265,7 @@ has_main_hand
 has_off_hand
 ```
 
-### [placeholder-api (return String)](https://modrinth.com/mod/placeholder-api)
+### [placeholder-api (return String)](https://placeholders.pb4.eu/user/default-placeholders/)
 ```
 placeholder_api_parse:arg
 ```
