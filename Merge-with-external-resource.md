@@ -12,10 +12,10 @@ Note that since there's premium plugin with no source code, i can't provide deta
 ### ItemsAdder
 Note that you need ItemsAdder at least equals or more than version [4.0.4](https://github.com/PluginBugs/Issues-ItemsAdder/issues/3969).  
 ```yaml
-    merge_other_plugins_resourcepacks_folders: #ItemsAdder/config.yml
-    - BetterHud/build
+build-folder-location: ItemsAdder/contents/BetterHud/resourcepack
+pack-type: folder #BetterHud/config.yml
 ```
-You can merge it by using ItemsAdder's merge config.
+You can merge it by using BetterHud's config.
 ```yaml
 effects:
   hide-scoreboard-numbers: false
